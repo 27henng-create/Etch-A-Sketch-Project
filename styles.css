@@ -1,0 +1,23 @@
+#container {
+    display: flex;
+    flex-direction: column;
+    flex:auto;
+    /* flex-wrap: wrap; Allows items to wrap to a new line */
+    /* grid-template-columns: repeat(16, 1fr);
+    grid-template-rows: repeat(16, 1fr); */
+    width: 500px;
+    height: 500px;
+    border: 1px solid black;
+}
+
+.row{
+    display: flex;
+    flex: auto;
+    flex-grow: 1;
+}
+
+.cell {
+    flex-grow: 1;
+    border: 1px solid black;
+}
+
