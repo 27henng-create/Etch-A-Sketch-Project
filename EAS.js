@@ -28,4 +28,10 @@ function createGrid() {
 
 
 
-btn.addEventListener("click", createGrid);
+btn.addEventListener("click", () => createGrid());
+
+
+document.querySelectorAll(".cell").forEach(cell => cell.addEventListener("hover", () => {
+    cell.computedStyleMap.backgroundColor = 'grey';
+    console.log('Hovered over grey')
+}));
