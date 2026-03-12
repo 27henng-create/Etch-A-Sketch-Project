@@ -1,6 +1,7 @@
 const btn = document.getElementById("resetBtn");
 const container = document.getElementById("container");
-
+const grey = document.querySelector(".grey")
+let currentColor = "grey"
 
 function createGrid() {
     document.querySelectorAll(".cell").forEach(cell => cell.remove());
@@ -21,7 +22,9 @@ function createGrid() {
             const cell = document.createElement("div");
             cell.classList.add("cell")
             row.appendChild(cell);
-            console.log(j)
+            cell.addEventListener("mouseover", () => {
+                cell.style.background = currentColor
+            });
         }
     }
 }
@@ -30,8 +33,11 @@ function createGrid() {
 
 btn.addEventListener("click", () => createGrid());
 
+grey.addEventListener("click", () => {
+    currentColor = "red";
+});
 
-document.querySelectorAll(".cell").forEach(cell => cell.addEventListener("hover", () => {
-    cell.computedStyleMap.backgroundColor = 'grey';
-    console.log('Hovered over grey')
-}));
+// document.querySelectorAll(".cell").forEach(box => box.addEventListener("mouseenter", function(t) {
+//     t.target.style.background = 'grey';
+//     console.log('Hovered over grey')
+// }));
